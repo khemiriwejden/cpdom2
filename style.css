@@ -1,0 +1,32 @@
+/* Centrer le contenu et ajouter de l'espace */
+.container {
+    text-align: center;
+    margin-top: 50px;
+    font-family: Arial, sans-serif;
+}
+
+/* La boîte dont la couleur va changer */
+#color-box {
+    width: 200px;
+    height: 200px;
+    margin: 20px auto;
+    background-color: #3498db; /* Couleur par défaut */
+    border-radius: 10px;
+    transition: background-color 0.3s ease; /* effet de transition */
+}
+
+/* Style du bouton */
+#change-color-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#change-color-btn:hover {
+    background-color: #27ae60;
+}
